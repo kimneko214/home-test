@@ -63,13 +63,13 @@ const CONFIG = {
   JAPAN_POST_PACKAGES: [
 
     {
-      label: "包裹 1",
+      label: "包裹 1（高级猫抓板）",
       trackingNumber: "CN134577206JP",
       note: "日本 → 加拿大"
     },
 
     {
-      label: "包裹 2",
+      label: "包裹 2（贴纸等杂物）",
       trackingNumber: "LX335531585JP",
       note: "日本 → 加拿大"
     }
