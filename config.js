@@ -70,7 +70,7 @@ const CONFIG = {
 
     {
       label: "包裹 2（中级猫抓板）",
-      trackingNumber: CN138574531JP",
+      trackingNumber: "CN138574531JP",
       note: "日本 → 加拿大"
     }
 
