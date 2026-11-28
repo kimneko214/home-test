@@ -1,11 +1,11 @@
-const CACHE = "home-test-v10-3";
+const CACHE = "home-test-v10-4";
 
 const ASSETS = [
   "./",
   "./index.html",
   "./style.css?v=10",
   "./config.js?v=10",
-  "./visit.js?v=10",
+  "./visit.js?v=10.3",
   "./app.js?v=10",
   "./bus.html",
   "./route.html",
